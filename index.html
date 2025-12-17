@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medhabi Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo">Medhabi Shop</div>
+  <div class="search-bar">
+    <input type="text" placeholder="Search for electronics...">
+    <button><i class="fas fa-search"></i></button>
+  </div>
+  <div class="header-icons">
+    <a href="#">Login</a>
+    <a href="#"><i class="fas fa-shopping-cart"></i> Cart (<span id="cart-count">0</span>)</a>
+  </div>
+</header>
+
+<!-- Categories -->
+<nav class="categories">
+  <a href="#">Mobiles</a>
+  <a href="#">Laptops</a>
+  <a href="#">TVs</a>
+  <a href="#">Accessories</a>
+  <a href="#">Gaming</a>
+</nav>
+
+<!-- Hero Carousel -->
+<section class="hero">
+  <div class="carousel">
+    <div class="slide active">
+      <img src="Banner 11.jpeg" alt="Banner 1">
+      <div class="hero-text">
+        <h2>Biggest Deals on Electronics!</h2>
+        <button>Shop Now</button>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="Banner 22.jpeg" alt="Banner 2">
+      <div class="hero-text">
+        <h2>Latest Gadgets Just For You!</h2>
+        <button>Shop Now</button>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="Banner 3.jpeg" alt="Banner 3">
+      <div class="hero-text">
+        <h2>Upgrade Your Tech Today!</h2>
+        <button>Shop Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-- Main Section -->
+<section class="main-content">
+  <!-- Filters Sidebar -->
+  <aside class="filters">
+    <h3>Filter by Price</h3>
+    <select id="priceFilter">
+      <option value="all">All</option>
+      <option value="low">Under $200</option>
+      <option value="mid">$200 - $500</option>
+      <option value="high">Above $500</option>
+    </select>
+  </aside>
+  
+ 
+  <!-- Products Grid -->
+  <div class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product-card" data-price="high">
+        <img src="Laptop.jpeg" alt="Laptop">
+        <h3>Laptop XYZ</h3>
+        <p>$800</p>
+        <p class="rating">⭐⭐⭐⭐☆</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <div class="product-card" data-price="mid">
+        <img src="Smartphone.jpeg" alt="Smartphone">
+        <h3>Smartphone ABC</h3>
+        <p>$500</p>
+        <p class="rating">⭐⭐⭐⭐☆</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <div class="product-card" data-price="mid">
+        <img src="TV.jpeg" alt="LED TV">
+        <h3>LED TV 42"</h3>
+        <p>$400</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <div class="product-card" data-price="low">
+        <img src="Headphone.jpeg" alt="Headphone">
+        <h3>Wireless Headphone</h3>
+        <p>$120</p>
+        <p class="rating">⭐⭐⭐⭐☆</p>
+        <button class="add-to-cart">Add to Cart</button>
+		
+      </div>
+	  
+	  
+	       <div class="product-card" data-price="low">
+        <img src="Watch.jpeg" alt="Headphone">
+        <h3>Wireless Headphone</h3>
+        <p>$120</p>
+        <p class="rating">⭐⭐⭐⭐☆</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <!-- Add more products here -->
+    </div>
+  </div>
+  
+</section>
+
+
+<!-- Footer -->
+<footer>
+  <div class="footer-columns">
+    <div>
+      <h3>Medhabi Shop</h3>
+      <p>Quality Electronics at Best Price</p>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <a href="#">Contact</a>
+      <a href="#">FAQ</a>
+      <a href="#">Shipping</a>
+    </div>
+  </div>
+  <p>© 2025 Medhabi Shop. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
